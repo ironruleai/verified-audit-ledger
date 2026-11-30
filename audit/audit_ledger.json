@@ -1,5 +1,5 @@
 {
-  "app_version": "3.26.65",
+  "app_version": "3.26.67",
   "as_of_date": "2026-11-30",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
@@ -20,35 +20,35 @@
     {
       "ai_cum_return_pct": 0.094,
       "ai_daily_return_pct": 0.094,
-      "alpha_pct": 0.094,
+      "alpha_pct": -1.597,
       "closed_trades_total": 0,
       "date": "2026-11-27",
-      "entry_hash": "52df3c3a5c4338e21ce28c5214b6e5a1b27dcfb4b9a482c7475328f1a2d91678",
+      "entry_hash": "790a97bd29898060308b5a7eab867f56c0cf436a3233daa60a2ec661ba10714b",
       "new_commitments": [],
       "prev_hash": "c6859d6e241966b4759ce9821bf13330d942d00592707548d80d97b0081071ff",
       "seq": 2,
-      "spy_cum_return_pct": 0.0,
-      "spy_daily_return_pct": 0.0
+      "spy_cum_return_pct": 1.691,
+      "spy_daily_return_pct": 1.691
     },
     {
       "ai_cum_return_pct": 0.596,
       "ai_daily_return_pct": 0.502,
-      "alpha_pct": 0.596,
+      "alpha_pct": -1.551,
       "closed_trades_total": 0,
       "date": "2026-11-30",
-      "entry_hash": "d9d3f680e3a646c92addfdfe9de5142e3677cc2a6507bb82416f55f597d72578",
+      "entry_hash": "c32b93ede4a6026221a2d03e2f27a6bca042d998f512efe3f66747bbff707e13",
       "new_commitments": [],
-      "prev_hash": "52df3c3a5c4338e21ce28c5214b6e5a1b27dcfb4b9a482c7475328f1a2d91678",
+      "prev_hash": "790a97bd29898060308b5a7eab867f56c0cf436a3233daa60a2ec661ba10714b",
       "seq": 3,
-      "spy_cum_return_pct": 0.0,
-      "spy_daily_return_pct": 0.0
+      "spy_cum_return_pct": 2.147,
+      "spy_daily_return_pct": 0.448
     }
   ],
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
     "chain_length": 3,
     "errors": [],
-    "head_hash": "d9d3f680e3a646c92addfdfe9de5142e3677cc2a6507bb82416f55f597d72578",
+    "head_hash": "c32b93ede4a6026221a2d03e2f27a6bca042d998f512efe3f66747bbff707e13",
     "ok": true,
     "pending_30d_commitments": 0,
     "verified_revealed_trades": 0
@@ -65,13 +65,13 @@
   "schema_version": 1,
   "summary": {
     "live_ai_cum_return_pct": 0.596,
-    "live_alpha_pct": 0.596,
-    "live_spy_cum_return_pct": 0.0,
+    "live_alpha_pct": -1.551,
+    "live_spy_cum_return_pct": 2.147,
     "pending_30d_commitments_count": 0,
     "revealed_closed_trades_count": 0,
     "revealed_win_rate_pct": null,
     "total_closed_trades_committed": 0,
     "trading_days_logged": 3
   },
-  "updated_at": "2026-11-30T23:16:30+00:00"
+  "updated_at": "2026-11-30T23:23:59+00:00"
 }
