@@ -1,0 +1,77 @@
+{
+  "app_version": "3.26.64",
+  "as_of_date": "2026-11-30",
+  "audit_url_en": "https://ironruleai.com/audit",
+  "audit_url_ja": "https://ironruleai.com/audit/ja",
+  "daily_nav": [
+    {
+      "ai_cum_return_pct": 0.0,
+      "ai_daily_return_pct": 0.0,
+      "alpha_pct": 0.0,
+      "closed_trades_total": 0,
+      "date": "2026-11-25",
+      "entry_hash": "c6859d6e241966b4759ce9821bf13330d942d00592707548d80d97b0081071ff",
+      "new_commitments": [],
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "seq": 1,
+      "spy_cum_return_pct": 0.0,
+      "spy_daily_return_pct": 0.0
+    },
+    {
+      "ai_cum_return_pct": 0.094,
+      "ai_daily_return_pct": 0.094,
+      "alpha_pct": 0.094,
+      "closed_trades_total": 0,
+      "date": "2026-11-27",
+      "entry_hash": "52df3c3a5c4338e21ce28c5214b6e5a1b27dcfb4b9a482c7475328f1a2d91678",
+      "new_commitments": [],
+      "prev_hash": "c6859d6e241966b4759ce9821bf13330d942d00592707548d80d97b0081071ff",
+      "seq": 2,
+      "spy_cum_return_pct": 0.0,
+      "spy_daily_return_pct": 0.0
+    },
+    {
+      "ai_cum_return_pct": 0.596,
+      "ai_daily_return_pct": 0.502,
+      "alpha_pct": 0.596,
+      "closed_trades_total": 0,
+      "date": "2026-11-30",
+      "entry_hash": "d9d3f680e3a646c92addfdfe9de5142e3677cc2a6507bb82416f55f597d72578",
+      "new_commitments": [],
+      "prev_hash": "52df3c3a5c4338e21ce28c5214b6e5a1b27dcfb4b9a482c7475328f1a2d91678",
+      "seq": 3,
+      "spy_cum_return_pct": 0.0,
+      "spy_daily_return_pct": 0.0
+    }
+  ],
+  "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
+  "integrity": {
+    "chain_length": 3,
+    "errors": [],
+    "head_hash": "d9d3f680e3a646c92addfdfe9de5142e3677cc2a6507bb82416f55f597d72578",
+    "ok": true,
+    "pending_30d_commitments": 0,
+    "verified_revealed_trades": 0
+  },
+  "live_tracking_since": "2026-11-16",
+  "pending_commitments": [],
+  "privacy_guarantees": [
+    "Strictly subscriber-mirror Paper ledger since live cutoff (isolated from any private accounts).",
+    "Percentage-only daily NAV vs. SPY — zero dollar balances, share counts, or open positions.",
+    "Closed trades are blinded via SHA-256 on Day 0 and revealed only 30 days after exit — zero exit reasons or proprietary indicator/stop rules."
+  ],
+  "reveal_delay_days": 30,
+  "revealed_closed_trades": [],
+  "schema_version": 1,
+  "summary": {
+    "live_ai_cum_return_pct": 0.596,
+    "live_alpha_pct": 0.596,
+    "live_spy_cum_return_pct": 0.0,
+    "pending_30d_commitments_count": 0,
+    "revealed_closed_trades_count": 0,
+    "revealed_win_rate_pct": null,
+    "total_closed_trades_committed": 0,
+    "trading_days_logged": 3
+  },
+  "updated_at": "2026-11-30T21:25:00+00:00"
+}
