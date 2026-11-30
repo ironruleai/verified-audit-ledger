@@ -1,5 +1,5 @@
 {
-  "app_version": "3.26.64",
+  "app_version": "3.26.65",
   "as_of_date": "2026-11-30",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
@@ -73,5 +73,5 @@
     "total_closed_trades_committed": 0,
     "trading_days_logged": 3
   },
-  "updated_at": "2026-11-30T21:25:00+00:00"
+  "updated_at": "2026-11-30T23:16:30+00:00"
 }
