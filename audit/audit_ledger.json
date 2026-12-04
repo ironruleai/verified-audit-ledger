@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.111",
-  "as_of_date": "2026-12-03",
+  "app_version": "3.26.122",
+  "as_of_date": "2026-12-04",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -81,19 +81,47 @@
       "seq": 6,
       "spy_cum_return_pct": 3.11,
       "spy_daily_return_pct": 0.024
+    },
+    {
+      "ai_cum_return_pct": -0.325,
+      "ai_daily_return_pct": -0.002,
+      "alpha_pct": -1.918,
+      "closed_trades_total": 1,
+      "date": "2026-12-04",
+      "entry_hash": "67b684fb99d4528c0ca597a9898e9813225ef1561655e67863662a26c6c4a2ae",
+      "new_commitments": [
+        {
+          "commitment_hash": "2838e627b62a166793acc149b1c661658fff754b40efe3430dce838d497ee7a8",
+          "committed_on": "2026-12-04",
+          "reveal_after_date": "2027-01-03",
+          "trade_id": "TRD-20261204-CC67869A32"
+        }
+      ],
+      "prev_hash": "be6cc39356d3c75b9c584c2f37066636978f63ad1088b3d63dda095877a78f11",
+      "seq": 7,
+      "spy_cum_return_pct": 1.593,
+      "spy_daily_return_pct": -1.471
     }
   ],
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 6,
+    "chain_length": 7,
     "errors": [],
-    "head_hash": "be6cc39356d3c75b9c584c2f37066636978f63ad1088b3d63dda095877a78f11",
+    "head_hash": "67b684fb99d4528c0ca597a9898e9813225ef1561655e67863662a26c6c4a2ae",
     "ok": true,
-    "pending_30d_commitments": 0,
+    "pending_30d_commitments": 1,
     "verified_revealed_trades": 0
   },
   "live_tracking_since": "2026-11-16",
-  "pending_commitments": [],
+  "pending_commitments": [
+    {
+      "commitment_hash": "2838e627b62a166793acc149b1c661658fff754b40efe3430dce838d497ee7a8",
+      "committed_on": "2026-12-04",
+      "reveal_after_date": "2027-01-03",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "trade_id": "TRD-20261204-CC67869A32"
+    }
+  ],
   "privacy_guarantees": [
     "Strictly subscriber-mirror Paper ledger since live cutoff (isolated from any private accounts).",
     "Percentage-only daily NAV vs. SPY — zero dollar balances, share counts, or open positions.",
@@ -103,14 +131,14 @@
   "revealed_closed_trades": [],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": -0.323,
-    "live_alpha_pct": -3.433,
-    "live_spy_cum_return_pct": 3.11,
-    "pending_30d_commitments_count": 0,
+    "live_ai_cum_return_pct": -0.325,
+    "live_alpha_pct": -1.918,
+    "live_spy_cum_return_pct": 1.593,
+    "pending_30d_commitments_count": 1,
     "revealed_closed_trades_count": 0,
     "revealed_win_rate_pct": null,
-    "total_closed_trades_committed": 0,
-    "trading_days_logged": 6
+    "total_closed_trades_committed": 1,
+    "trading_days_logged": 7
   },
-  "updated_at": "2026-12-03T21:25:00+00:00"
+  "updated_at": "2026-12-04T21:25:00+00:00"
 }
