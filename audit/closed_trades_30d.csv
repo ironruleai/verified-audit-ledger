@@ -1,1 +1,2 @@
 trade_id,status,symbol,side,entry_date,entry_price,exit_date,exit_price,return_pct,holding_days,committed_on,reveal_after_date,commitment_hash,salt
+TRD-20261204-CC67869A32,COMMITTED_PENDING_30D_REVEAL,BLINDED_30D,LONG,,,,,,,2026-12-04,2027-01-03,2838e627b62a166793acc149b1c661658fff754b40efe3430dce838d497ee7a8,
