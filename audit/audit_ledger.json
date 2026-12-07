@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.122",
-  "as_of_date": "2026-12-04",
+  "app_version": "3.26.148",
+  "as_of_date": "2026-12-07",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -101,13 +101,39 @@
       "seq": 7,
       "spy_cum_return_pct": 1.593,
       "spy_daily_return_pct": -1.471
+    },
+    {
+      "ai_cum_return_pct": -0.358,
+      "ai_daily_return_pct": -0.033,
+      "alpha_pct": -1.951,
+      "closed_trades_total": 1,
+      "date": "2026-12-05",
+      "entry_hash": "7a1343071754a9027ea811752cca149fbf7792ed51aec0f3f03bc123452a431e",
+      "new_commitments": [],
+      "prev_hash": "67b684fb99d4528c0ca597a9898e9813225ef1561655e67863662a26c6c4a2ae",
+      "seq": 8,
+      "spy_cum_return_pct": 1.593,
+      "spy_daily_return_pct": 0.0
+    },
+    {
+      "ai_cum_return_pct": -0.569,
+      "ai_daily_return_pct": -0.212,
+      "alpha_pct": -1.176,
+      "closed_trades_total": 1,
+      "date": "2026-12-07",
+      "entry_hash": "d8c03fbc58d475bc68c25a78a30f841803b6ce91b23632f344311b2f99eff3e2",
+      "new_commitments": [],
+      "prev_hash": "7a1343071754a9027ea811752cca149fbf7792ed51aec0f3f03bc123452a431e",
+      "seq": 9,
+      "spy_cum_return_pct": 0.607,
+      "spy_daily_return_pct": -0.971
     }
   ],
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 7,
+    "chain_length": 9,
     "errors": [],
-    "head_hash": "67b684fb99d4528c0ca597a9898e9813225ef1561655e67863662a26c6c4a2ae",
+    "head_hash": "d8c03fbc58d475bc68c25a78a30f841803b6ce91b23632f344311b2f99eff3e2",
     "ok": true,
     "pending_30d_commitments": 1,
     "verified_revealed_trades": 0
@@ -131,14 +157,14 @@
   "revealed_closed_trades": [],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": -0.325,
-    "live_alpha_pct": -1.918,
-    "live_spy_cum_return_pct": 1.593,
+    "live_ai_cum_return_pct": -0.569,
+    "live_alpha_pct": -1.176,
+    "live_spy_cum_return_pct": 0.607,
     "pending_30d_commitments_count": 1,
     "revealed_closed_trades_count": 0,
     "revealed_win_rate_pct": null,
     "total_closed_trades_committed": 1,
-    "trading_days_logged": 7
+    "trading_days_logged": 9
   },
-  "updated_at": "2026-12-04T21:25:00+00:00"
+  "updated_at": "2026-12-07T21:25:00+00:00"
 }
