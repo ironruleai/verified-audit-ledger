@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.191",
-  "as_of_date": "2026-12-15",
+  "app_version": "3.26.194",
+  "as_of_date": "2026-12-16",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -205,13 +205,26 @@
       "seq": 15,
       "spy_cum_return_pct": -3.937,
       "spy_daily_return_pct": -1.273
+    },
+    {
+      "ai_cum_return_pct": -0.593,
+      "ai_daily_return_pct": 0.059,
+      "alpha_pct": 2.285,
+      "closed_trades_total": 1,
+      "date": "2026-12-16",
+      "entry_hash": "0450b3216a8e7f742213518a394f42b6cba2d4b39921e582ff5fdde90d4a3a77",
+      "new_commitments": [],
+      "prev_hash": "c5494e985aa98a94bf9e84e9818790101dddd6b3c6b9230402dbdb672ce1f5f0",
+      "seq": 16,
+      "spy_cum_return_pct": -2.878,
+      "spy_daily_return_pct": 1.102
     }
   ],
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 15,
+    "chain_length": 16,
     "errors": [],
-    "head_hash": "c5494e985aa98a94bf9e84e9818790101dddd6b3c6b9230402dbdb672ce1f5f0",
+    "head_hash": "0450b3216a8e7f742213518a394f42b6cba2d4b39921e582ff5fdde90d4a3a77",
     "ok": true,
     "pending_30d_commitments": 1,
     "verified_revealed_trades": 0
@@ -235,14 +248,14 @@
   "revealed_closed_trades": [],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": -0.652,
-    "live_alpha_pct": 3.285,
-    "live_spy_cum_return_pct": -3.937,
+    "live_ai_cum_return_pct": -0.593,
+    "live_alpha_pct": 2.285,
+    "live_spy_cum_return_pct": -2.878,
     "pending_30d_commitments_count": 1,
     "revealed_closed_trades_count": 0,
     "revealed_win_rate_pct": null,
     "total_closed_trades_committed": 1,
-    "trading_days_logged": 15
+    "trading_days_logged": 16
   },
-  "updated_at": "2026-12-15T21:25:00+00:00"
+  "updated_at": "2026-12-16T21:25:00+00:00"
 }
