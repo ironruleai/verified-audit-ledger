@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.194",
-  "as_of_date": "2026-12-16",
+  "app_version": "3.26.195",
+  "as_of_date": "2026-12-17",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -218,17 +218,32 @@
       "seq": 16,
       "spy_cum_return_pct": -2.878,
       "spy_daily_return_pct": 1.102
+    },
+    {
+      "ai_cum_return_pct": -0.904,
+      "ai_daily_return_pct": -0.313,
+      "alpha_pct": -1.229,
+      "closed_trades_total": 1,
+      "date": "2026-12-17",
+      "entry_hash": "b7747d48b9e1b32e8847b386fe22e236626d106356c8e5e63a9195cbeccac9ab",
+      "new_commitments": [],
+      "prev_hash": "0450b3216a8e7f742213518a394f42b6cba2d4b39921e582ff5fdde90d4a3a77",
+      "seq": 17,
+      "spy_cum_return_pct": 0.325,
+      "spy_daily_return_pct": 3.298
     }
   ],
+  "external_witness": null,
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 16,
+    "chain_length": 17,
     "errors": [],
-    "head_hash": "0450b3216a8e7f742213518a394f42b6cba2d4b39921e582ff5fdde90d4a3a77",
+    "head_hash": "b7747d48b9e1b32e8847b386fe22e236626d106356c8e5e63a9195cbeccac9ab",
     "ok": true,
     "pending_30d_commitments": 1,
     "verified_revealed_trades": 0
   },
+  "latest_release_tag": "",
   "live_tracking_since": "2026-11-16",
   "pending_commitments": [
     {
@@ -248,14 +263,14 @@
   "revealed_closed_trades": [],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": -0.593,
-    "live_alpha_pct": 2.285,
-    "live_spy_cum_return_pct": -2.878,
+    "live_ai_cum_return_pct": -0.904,
+    "live_alpha_pct": -1.229,
+    "live_spy_cum_return_pct": 0.325,
     "pending_30d_commitments_count": 1,
     "revealed_closed_trades_count": 0,
     "revealed_win_rate_pct": null,
     "total_closed_trades_committed": 1,
-    "trading_days_logged": 16
+    "trading_days_logged": 17
   },
-  "updated_at": "2026-12-16T21:25:00+00:00"
+  "updated_at": "2026-12-17T21:25:00+00:00"
 }
