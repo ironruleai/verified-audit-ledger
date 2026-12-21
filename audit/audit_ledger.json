@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.198",
-  "as_of_date": "2026-12-18",
+  "app_version": "3.26.204",
+  "as_of_date": "2026-12-21",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -263,6 +263,19 @@
       "seq": 18,
       "spy_cum_return_pct": 0.325,
       "spy_daily_return_pct": 0.0
+    },
+    {
+      "ai_cum_return_pct": 0.083,
+      "ai_daily_return_pct": 0.996,
+      "alpha_pct": -2.316,
+      "closed_trades_total": 4,
+      "date": "2026-12-21",
+      "entry_hash": "b629ed918439e05a8897bdaced879f69a8575a8ab4fe9fdada149e11b969f761",
+      "new_commitments": [],
+      "prev_hash": "c8a033d5f5a289de74cee4e9db84af39aa60f9c5232231a59f79f26e6cf07946",
+      "seq": 19,
+      "spy_cum_return_pct": 2.399,
+      "spy_daily_return_pct": 2.067
     }
   ],
   "external_witness": {
@@ -278,12 +291,12 @@
   },
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 18,
+    "chain_length": 19,
     "errors": [],
-    "head_hash": "c8a033d5f5a289de74cee4e9db84af39aa60f9c5232231a59f79f26e6cf07946",
+    "head_hash": "b629ed918439e05a8897bdaced879f69a8575a8ab4fe9fdada149e11b969f761",
     "ok": true,
-    "pending_30d_commitments": 4,
-    "verified_revealed_trades": 0
+    "pending_30d_commitments": 3,
+    "verified_revealed_trades": 1
   },
   "latest_release_tag": "v2026.12.18",
   "live_tracking_since": "2026-11-16",
@@ -308,13 +321,6 @@
       "reveal_after_date": "2027-01-03",
       "status": "COMMITTED_PENDING_30D_REVEAL",
       "trade_id": "TRD-20261204-2D157BEC75"
-    },
-    {
-      "commitment_hash": "7c0868160c6ac6986a50ae571b9d1e12ea48df5fa3f7e29a663c27c6af5b69c9",
-      "committed_on": "2026-11-20",
-      "reveal_after_date": "2026-12-20",
-      "status": "COMMITTED_PENDING_30D_REVEAL",
-      "trade_id": "TRD-20261120-37972A8768"
     }
   ],
   "privacy_guarantees": [
@@ -323,17 +329,34 @@
     "Closed trades are blinded via SHA-256 on Day 0 and revealed only 30 days after exit — zero exit reasons or proprietary indicator/stop rules."
   ],
   "reveal_delay_days": 30,
-  "revealed_closed_trades": [],
+  "revealed_closed_trades": [
+    {
+      "commitment_hash": "7c0868160c6ac6986a50ae571b9d1e12ea48df5fa3f7e29a663c27c6af5b69c9",
+      "committed_on": "2026-11-20",
+      "entry_date": "2026-11-19",
+      "entry_price": 505.54,
+      "exit_date": "2026-11-20",
+      "exit_price": 489.08,
+      "holding_days": 1,
+      "return_pct": -3.26,
+      "reveal_after_date": "2026-12-20",
+      "salt": "4615d628ccfd97357a2593d19fbc145d",
+      "side": "LONG",
+      "status": "REVEALED_VERIFIABLE",
+      "symbol": "MSFT",
+      "trade_id": "TRD-20261120-37972A8768"
+    }
+  ],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": -0.904,
-    "live_alpha_pct": -1.229,
-    "live_spy_cum_return_pct": 0.325,
-    "pending_30d_commitments_count": 4,
-    "revealed_closed_trades_count": 0,
-    "revealed_win_rate_pct": null,
+    "live_ai_cum_return_pct": 0.083,
+    "live_alpha_pct": -2.316,
+    "live_spy_cum_return_pct": 2.399,
+    "pending_30d_commitments_count": 3,
+    "revealed_closed_trades_count": 1,
+    "revealed_win_rate_pct": 0.0,
     "total_closed_trades_committed": 4,
-    "trading_days_logged": 18
+    "trading_days_logged": 19
   },
-  "updated_at": "2026-12-18T00:26:10+00:00"
+  "updated_at": "2026-12-21T21:25:00+00:00"
 }
