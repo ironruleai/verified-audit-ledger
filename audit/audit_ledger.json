@@ -325,15 +325,15 @@
     }
   ],
   "external_witness": {
-    "head_hash": "d0ec2755f333b401199cb7d72db89e5cdf8b7cae9d421aed45f29627cd64a4b2",
+    "head_hash": "96b5907aab2c5ea50ba77a636962b632a8fd993c415632dcacf8e488264981c2",
     "provider": "sigstore_rekor",
-    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiJkMGVjMjc1NWYzMzNiNDAxMTk5Y2I3ZDcyZGI4OWU1Y2RmOGI3Y2FlOWQ0MjFhZWQ0NWYyOTYyN2NkNjRhNGIyIn19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJUUNSaUkrTzNXVm9BYUI4NG10N3pNWVdzQnozMytmUHRoSTFhRkNFbWVqNk5RSWdGL2lFenVVdTI5dlJyTDJtL1B1U1BlaGlsUjFSR3BXV1RtM2g3d1lEOFhrPSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
-    "rekor_log_index": 4571263313,
-    "rekor_url": "https://search.sigstore.dev/?logIndex=4571263313",
-    "rekor_uuid": "3f28651b144fe93cfc65e1f9bca64b1acdcbea478e3685f741c3cbef31e671edbe29469791352f91",
+    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiI5NmI1OTA3YWFiMmM1ZWE1MGJhNzdhNjM2OTYyYjYzMmE4ZmQ5OTNjNDE1NjMyZGNhY2Y4ZTQ4ODI2NDk4MWMyIn19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FUUNJQXVQWWJMQ05hdEdzRFlHUXRTaFhyTHVMZ21nODI5Kzg1TG9FV0pNdzdGNUFpQW91aDA3N0pMYzFmQVBhak1PTG56Q3oyVDQ1MUg3a0d6VHh2cmMzUkppMEE9PSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
+    "rekor_log_index": 4579811328,
+    "rekor_url": "https://search.sigstore.dev/?logIndex=4579811328",
+    "rekor_uuid": "3f28651b144fe93c79ca07ec72b2be93e12b2a62c0bd63a6719d0f35db9becce2b26c5f1dd4277d9",
     "verified_payload_match": true,
     "wayback_url": "",
-    "witnessed_at": "2026-12-23T21:25:04+00:00"
+    "witnessed_at": "2026-12-24T21:25:03+00:00"
   },
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
@@ -344,7 +344,7 @@
     "pending_30d_commitments": 4,
     "verified_revealed_trades": 1
   },
-  "latest_release_tag": "v2026.12.23",
+  "latest_release_tag": "v2026.12.24",
   "live_tracking_since": "2026-11-16",
   "pending_commitments": [
     {
