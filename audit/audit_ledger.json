@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.227",
-  "as_of_date": "2026-12-29",
+  "app_version": "3.26.229",
+  "as_of_date": "2026-12-30",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -348,29 +348,42 @@
       "seq": 24,
       "spy_cum_return_pct": 3.051,
       "spy_daily_return_pct": -0.328
+    },
+    {
+      "ai_cum_return_pct": 0.571,
+      "ai_daily_return_pct": -0.728,
+      "alpha_pct": -1.552,
+      "closed_trades_total": 5,
+      "date": "2026-12-30",
+      "entry_hash": "f73c156b3e8e7bd6d5b4bf9b85c75e730c9b811b9f003703fa70686f1a43d1f2",
+      "new_commitments": [],
+      "prev_hash": "2b30d2152f10c3e8ee3ed47f853869c8f2b02231d0351b6da76ffd040f541c54",
+      "seq": 25,
+      "spy_cum_return_pct": 2.123,
+      "spy_daily_return_pct": -0.901
     }
   ],
   "external_witness": {
-    "head_hash": "48c6e2fe3f6ab87d42c2c7691d52b46a4af9ad13404e9a19634282ffb7a715a5",
+    "head_hash": "2b30d2152f10c3e8ee3ed47f853869c8f2b02231d0351b6da76ffd040f541c54",
     "provider": "sigstore_rekor",
-    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiI0OGM2ZTJmZTNmNmFiODdkNDJjMmM3NjkxZDUyYjQ2YTRhZjlhZDEzNDA0ZTlhMTk2MzQyODJmZmI3YTcxNWE1In19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FUUNJQ0hrUGpVaW54QnljcGdXanN3NFNZNVJwbEtlZ1B0dlg5OUtNc1QxR3JCSkFpQWlDbVNGNnJad2pOMm9teGR6QkFFc0FPUlE5MnMvSkN1OTNKNVdqOTUxL3c9PSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
-    "rekor_log_index": 4616289750,
-    "rekor_url": "https://search.sigstore.dev/?logIndex=4616289750",
-    "rekor_uuid": "3f28651b144fe93c17053092d193bbe22839b2becbdb718d6c1b51472e1a634feeef7341d9159bf5",
+    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiIyYjMwZDIxNTJmMTBjM2U4ZWUzZWQ0N2Y4NTM4NjljOGYyYjAyMjMxZDAzNTFiNmRhNzZmZmQwNDBmNTQxYzU0In19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJRXNSa2tXaTVHLzZvRUx3bXBtZUVmWlRyQndGaUpVWndYcU5GQXE0QUw4b0FpRUFxKzNwY0dsUUVwdlIvdFlHL1JzRkU5M1hCcFl6YTVsSjV0NW15WWFURlNnPSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
+    "rekor_log_index": 4636007591,
+    "rekor_url": "https://search.sigstore.dev/?logIndex=4636007591",
+    "rekor_uuid": "3f28651b144fe93c80857fe9c852385b953dee225f244be63523ef44ef0d50bfc59f4f9488dea53a",
     "verified_payload_match": true,
     "wayback_url": "",
-    "witnessed_at": "2026-12-28T21:25:04+00:00"
+    "witnessed_at": "2026-12-29T21:25:03+00:00"
   },
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
-    "chain_length": 24,
+    "chain_length": 25,
     "errors": [],
-    "head_hash": "2b30d2152f10c3e8ee3ed47f853869c8f2b02231d0351b6da76ffd040f541c54",
+    "head_hash": "f73c156b3e8e7bd6d5b4bf9b85c75e730c9b811b9f003703fa70686f1a43d1f2",
     "ok": true,
     "pending_30d_commitments": 4,
     "verified_revealed_trades": 1
   },
-  "latest_release_tag": "v2026.12.28",
+  "latest_release_tag": "v2026.12.29",
   "live_tracking_since": "2026-11-16",
   "pending_commitments": [
     {
@@ -428,14 +441,14 @@
   ],
   "schema_version": 1,
   "summary": {
-    "live_ai_cum_return_pct": 1.309,
-    "live_alpha_pct": -1.742,
-    "live_spy_cum_return_pct": 3.051,
+    "live_ai_cum_return_pct": 0.571,
+    "live_alpha_pct": -1.552,
+    "live_spy_cum_return_pct": 2.123,
     "pending_30d_commitments_count": 4,
     "revealed_closed_trades_count": 1,
     "revealed_win_rate_pct": 0.0,
     "total_closed_trades_committed": 5,
-    "trading_days_logged": 24
+    "trading_days_logged": 25
   },
-  "updated_at": "2026-12-29T21:25:00+00:00"
+  "updated_at": "2026-12-30T21:25:00+00:00"
 }
