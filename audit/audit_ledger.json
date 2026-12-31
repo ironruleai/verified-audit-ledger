@@ -1,6 +1,6 @@
 {
-  "app_version": "3.26.229",
-  "as_of_date": "2026-12-30",
+  "app_version": "3.26.237",
+  "as_of_date": "2026-12-31",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
   "daily_nav": [
@@ -364,15 +364,15 @@
     }
   ],
   "external_witness": {
-    "head_hash": "2b30d2152f10c3e8ee3ed47f853869c8f2b02231d0351b6da76ffd040f541c54",
+    "head_hash": "f73c156b3e8e7bd6d5b4bf9b85c75e730c9b811b9f003703fa70686f1a43d1f2",
     "provider": "sigstore_rekor",
-    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiIyYjMwZDIxNTJmMTBjM2U4ZWUzZWQ0N2Y4NTM4NjljOGYyYjAyMjMxZDAzNTFiNmRhNzZmZmQwNDBmNTQxYzU0In19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJRXNSa2tXaTVHLzZvRUx3bXBtZUVmWlRyQndGaUpVWndYcU5GQXE0QUw4b0FpRUFxKzNwY0dsUUVwdlIvdFlHL1JzRkU5M1hCcFl6YTVsSjV0NW15WWFURlNnPSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
-    "rekor_log_index": 4636007591,
-    "rekor_url": "https://search.sigstore.dev/?logIndex=4636007591",
-    "rekor_uuid": "3f28651b144fe93c80857fe9c852385b953dee225f244be63523ef44ef0d50bfc59f4f9488dea53a",
+    "rekor_body_b64": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiJmNzNjMTU2YjNlOGU3YmQ2ZDViNGJmOWI4NWM3NWU3MzBjOWI4MTFiOWYwMDM3MDNmYTcwNjg2ZjFhNDNkMWYyIn19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJUUNpdmg2NU80bTU5YVZWWTFrdkF4c2tzOG0wQUZ5NmJZL3ZjTEFsSkFDdStBSWdNZEoxenVISHh1MXAxSnJpSkwxb05kN1ZhTUdBR29ZRTlVYk1jMnE2cENVPSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGTmtsd1NVRlplazlxSzBwTk5qQkRXblZOTTJ4bE9GSmhjWGRJTmdwSllXUTFVV2xvV1VKWVltMTRObXhPZERRdk1YVkJObTV3Wm5CcGIwTmxOV0phVWpCaFdWaENia3h2Y2xoSFFrZG1TRGxWY0ROSGJDdEJQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
+    "rekor_log_index": 4655847690,
+    "rekor_url": "https://search.sigstore.dev/?logIndex=4655847690",
+    "rekor_uuid": "3f28651b144fe93cfd77044921a8bc7b98ef943444fafff9f5c962e71dba3aff65c87ec83681010d",
     "verified_payload_match": true,
     "wayback_url": "",
-    "witnessed_at": "2026-12-29T21:25:03+00:00"
+    "witnessed_at": "2026-12-30T21:25:03+00:00"
   },
   "github_mirror_url": "https://github.com/ironruleai/verified-audit-ledger",
   "integrity": {
@@ -380,12 +380,51 @@
     "errors": [],
     "head_hash": "f73c156b3e8e7bd6d5b4bf9b85c75e730c9b811b9f003703fa70686f1a43d1f2",
     "ok": true,
-    "pending_30d_commitments": 4,
+    "pending_30d_commitments": 9,
     "verified_revealed_trades": 1
   },
-  "latest_release_tag": "v2026.12.29",
+  "latest_release_tag": "v2026.12.30",
   "live_tracking_since": "2026-11-16",
   "pending_commitments": [
+    {
+      "commitment_hash": "7184e4488fe5a2faf3c535cdc33a3bf56d24c4fb0868dd03909d38726cc60116",
+      "committed_on": "2026-12-31",
+      "reveal_after_date": "2027-01-30",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "trade_id": "TRD-20261231-86E9AAE5DA"
+    },
+    {
+      "commitment_hash": "2eecf27f23a6ceafa1885c192758ae20849754c3140788f9248f4df26e9067c4",
+      "committed_on": "2026-12-23",
+      "reveal_after_date": "2027-01-22",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "supersedes_trade_id": "TRD-20261222-A2D413611D",
+      "trade_id": "TRD-20261223-FCAE9A778F"
+    },
+    {
+      "commitment_hash": "b17b0a7e84609597241a9944699a2091de14a2a72de84e0758be700063562394",
+      "committed_on": "2026-12-23",
+      "reveal_after_date": "2027-01-22",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "supersedes_trade_id": "TRD-20261120-37972A8768",
+      "trade_id": "TRD-20261223-A48E142B59"
+    },
+    {
+      "commitment_hash": "d949be269a6247dadc5fcdd9213b4f41649bb15d9fd09b0452952a3a00f5995b",
+      "committed_on": "2026-12-23",
+      "reveal_after_date": "2027-01-22",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "supersedes_trade_id": "TRD-20261214-D895AA9049",
+      "trade_id": "TRD-20261223-0E6A0D1EC9"
+    },
+    {
+      "commitment_hash": "ad43a84c81ce9807340b6ea48ac190f3e9b06b09a652b0eaeea90114e31c3053",
+      "committed_on": "2026-12-23",
+      "reveal_after_date": "2027-01-22",
+      "status": "COMMITTED_PENDING_30D_REVEAL",
+      "supersedes_trade_id": "TRD-20261204-2D157BEC75",
+      "trade_id": "TRD-20261223-09C935E612"
+    },
     {
       "commitment_hash": "a1ac4712b1d24cc3f7ddc9668c66b861c7fd6d80b680dc884242b7f998de54f8",
       "committed_on": "2026-12-22",
@@ -444,11 +483,11 @@
     "live_ai_cum_return_pct": 0.571,
     "live_alpha_pct": -1.552,
     "live_spy_cum_return_pct": 2.123,
-    "pending_30d_commitments_count": 4,
+    "pending_30d_commitments_count": 9,
     "revealed_closed_trades_count": 1,
     "revealed_win_rate_pct": 0.0,
-    "total_closed_trades_committed": 5,
+    "total_closed_trades_committed": 10,
     "trading_days_logged": 25
   },
-  "updated_at": "2026-12-30T21:25:00+00:00"
+  "updated_at": "2026-12-31T21:25:00+00:00"
 }
