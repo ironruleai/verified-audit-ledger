@@ -1,5 +1,5 @@
 {
-  "app_version": "3.26.237",
+  "app_version": "3.26.239",
   "as_of_date": "2026-12-31",
   "audit_url_en": "https://ironruleai.com/audit",
   "audit_url_ja": "https://ironruleai.com/audit/ja",
@@ -383,7 +383,7 @@
     "pending_30d_commitments": 9,
     "verified_revealed_trades": 1
   },
-  "latest_release_tag": "v2026.12.30",
+  "latest_release_tag": "v2026.12.31",
   "live_tracking_since": "2026-11-16",
   "pending_commitments": [
     {
